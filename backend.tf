@@ -9,7 +9,7 @@ terraform {
 
 terraform {
   backend "s3" {
-    bucket  = "immune-g2-s3-01"
+    bucket  = "immune-g2-s3-01-2"
     key     = "terraform/state/production/terraform.tfstate"
     region  = "us-east-1"
     encrypt = true
